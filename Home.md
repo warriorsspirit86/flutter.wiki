@@ -1,12 +1,15 @@
 ### Flutter Engine
 
-Flutter is Google's **mobile app SDK** for crafting high-quality native interfaces in record time. Flutter works with existing code, is used by developers and organizations around the world, and is free and open source.
+By referring to flutter's office web portal, flutter is Google’s UI toolkit or an SDK for building high quality natively compiled applications for mobile, web, and desktop from a single codebase. While stated so, flutter can run on Android and iOS. Flutter is the native UI toolkit for google's upcoming Fuchsia OS. Flutter is at an experimental state to run on Windows and Linux OS as well. So, it pretty much covers a wide range of devices.
+Flutter is Google's **mobile app SDK**  for crafting high-quality native interfaces in record time. Flutter works with existing code, is used by developers and organizations around the world, and is free and open source.
 
-The Flutter Engine is a portable runtime for hosting Flutter applications. It implements Flutter's core libraries, including animation and graphics, file and network I/O, accessibility support, plugin architecture, and a Dart runtime and compiles toolchain. Most developers will interact with Flutter via the Flutter Framework, which provides a modern, reactive framework, and a rich set of platform, layout, and foundation widgets.
+It implements Flutter's core libraries, including animation and graphics, file and network I/O, accessibility support, plugin architecture, and a Dart runtime and compiles toolchain.
 
-If you are new to Flutter, then you will find more general information on the Flutter project, including tutorials and samples, on our Web site at Flutter.dev. For specific information about Flutter's APIs, consider our API reference which can be found at the docs.flutter.dev.
+Flutter is a fully open-source project.
 
-Flutter is a fully open-source project, and we welcome contributions. Information on how to get started can be found at our contributor guide.
+* Each of the application gets there own engine
+* And so each app has such four task runner associated with it
+* Task runner may run in the same thread or individual separate thread is totally dependent upon how it is built.
 
 ### UI Task Runner
 
